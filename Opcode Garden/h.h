@@ -3,10 +3,12 @@
 #include <cstdint>
 
 enum Opcode : uint8_t {
-    OP_HALT = 0x0F,
-    OP_LOAD = 0xAD,
-    OP_XOR  = 0x0E,
-    OP_ADD  = 0x2B,
+    OP_HALT = 0xFA,
+    OP_LOAD = 0xDE,
+    OP_XOR  = 0xD0,
+    OP_ADD  = 0x0D,
+    OP_SUB  = 0x3A,
+    OP_JNZ  = 0x4C,
     OP_CMP  = 0x6F,
 };
 
